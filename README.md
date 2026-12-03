@@ -1,4 +1,4 @@
-# LoFed: Local affinity and federated contrastive score fusion for graph anomaly detection
+# LoFed: Partition-robust graph anomaly detection via local affinity and federated contrastive learning
 
 ![The proposed framework](framework.png)
 
